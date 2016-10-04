@@ -8,7 +8,7 @@ Pore3D features are available through the high-level scripting environment [IDL]
 
 **References**
 
-If you use this software please cite: F. Brun et al., Pore3D: A software library for quantitative analysis of porous media (2010) Nuclear Instruments and Methods in Physics Research, Section A: Accelerators, Spectrometers, Detectors and Associated Equipment, 615 (3), pp. 326-332..
+If you use this software please cite: F. Brun et al., Pore3D: A software library for quantitative analysis of porous media (2010) Nuclear Instruments and Methods in Physics Research, Section A: Accelerators, Spectrometers, Detectors and Associated Equipment, 615 (3), pp. 326-332.
 
 **Installation**
 
@@ -21,3 +21,7 @@ User documentation in HTML format can be downloaded from the Releases section of
 **Credits**
 
 The software has been developed in collaboration with the University of Trieste (http://www.units.it).
+
+**License**
+
+The project is licensed under the GPL-v3 license.
